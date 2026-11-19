@@ -8,7 +8,7 @@ I'm an engineer with a marketer's brain. I care about who the product is for, ho
 
 ### 🏆 1st Place: HackDécouverte II (HackConcordia, Nov 2026)
 
-<img src="assets/hackdecouverte-1st-place.jpg" alt="Jainder screaming as Hey Jenna is announced 1st place at HackDécouverte II" width="380" align="right">
+<img src="assets/hackdecouverte-scream.jpg" alt="Jainder screaming as Hey Jenna is announced 1st place at HackDécouverte II" width="380" align="right">
 
 **[Hey Jenna](https://github.com/JainderBal/heyJenna)**: *big ideas for every little space.*
 Students moving closer to campus get an empty apartment and a tight budget. Upload a **floor plan** and a **moodboard**, and Hey Jenna furnishes every room in 3D with **real IKEA furniture** that matches your style and fits your budget.
