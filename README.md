@@ -1,45 +1,82 @@
-## Hi there 👋 I'm Jainder Bal
+## Hi, I'm Jainder 👋
 
-<!--
- is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**I build products people want, then I make people want them.** Third-year Computer Science student at John Abbott College (Montréal), and most recently **🥇 1st place at HackDécouverte II**.
 
-Here are some ideas to get you started:
+I'm an engineer with a marketer's brain. I care about who the product is for, how it feels the first time you open it, and the story that gets someone to try it. I ship working apps across web, desktop, iOS and Android, build with AI agents every day, and film and edit my own content.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
 
-# 💫 About Me:
-I am a third-year computer science student at John Abbott College, passionate about software development, problem-solving, and building practical, real-world applications.
+### 🏆 1st Place: HackDécouverte II (HackConcordia, Nov 2026)
 
-# 🌱 I’m currently learning
-- Game Programming with JavaScript! 👾🎮
-- Coding with AI Agents 🤖
-- Android Apps with Kotlin 📱
+<img src="assets/hackdecouverte-1st-place.jpg" alt="Jainder celebrating 1st place at HackDécouverte II" width="380" align="right">
 
-# 💻 Tech Stack:
-Languages: 
-![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white&style=for-the-badge)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
+**[Hey Jenna](https://github.com/JainderBal/heyJenna)**: *big ideas for every little space.*
+Students moving closer to campus get an empty apartment and a tight budget. Upload a **floor plan** and a **moodboard**, and Hey Jenna furnishes every room in 3D with **real IKEA furniture** that matches your style and fits your budget.
+
+- 📐 **Floor plan → 3D room:** Claude reads real plans (mixed units, bilingual labels, open walls); our code converts dimensions and repairs missing walls
+- 🎨 **Moodboard → style:** colour palette (60/30/10) plus style profile
+- 🛋️ **Real products:** IKEA search filtered by size, colour, material and per-room budget
+- 🧩 **Layout engine:** Python service tests arrangements against interior-design rules (clear paths, focal points, balance)
+- 🖱️ **Live 3D editing** in three.js, photoreal renders from a Blender worker
+
+`React` `Electron` `NestJS` `PostgreSQL` `Prisma` `Python` `Blender` `three.js` `Claude`
+
+Built in one day with Christopher Cardoza and Fanuel Wara, out of 63 projects · [Devpost](https://devpost.com/software/hey-jenna)
+
+<br clear="right"/>
+
+---
+
+### 📣 Beyond the code: product, brand & content
+
+- **Brand first, features second.** Hey Jenna had a name, a voice and a landing page (*"Every room starts as a feeling."*) before the judges saw a line of code. Our takeaway from the win: a clear brand identity makes everything else easier to build *and* to sell.
+- **Start from a real customer.** We built Hey Jenna for one specific person: an incoming Concordia student trading a long commute for a small, empty apartment on a student budget.
+- **Growth, automated.** I built an outreach tool for my college's internship program that finds Montréal tech companies and open roles, enriches contacts, and tracks every conversation so nobody gets double-contacted or dropped.
+- **I make the content too.** I film on my own camera, colour-grade and cut short-form video, and write the hooks and captions. My hackathon win is currently being edited into a LinkedIn video.
+- **Pitching is part of building.** I'll test an idea on mentors, strangers and other teams before writing the code, then present the demo myself.
+
+---
+
+### 🚀 Other things I've shipped
+
+| Project | What it does | Interesting part |
+|---|---|---|
+| **[Posture Coach](https://github.com/JainderBal/Posture)** | Desktop app that watches your posture through the webcam and nudges you only when you slouch | On-device pose + face tracking (MediaPipe, WASM), personal calibration, zero network calls. Downloadable installer |
+| **[ChargePath](https://github.com/JainderBal/Chargepath)** | iOS EV-charging app: live stations, road-trip planning with charging stops, in-app turn-by-turn navigation | Programmatic UIKit, MVVM + Coordinator, Open Charge Map + Google Navigation SDK, 46 unit tests, EN/FR |
+| **[multiagent](https://github.com/JainderBal/multiagent)** | Runs several Claude Code agents in parallel on one repo | Prevents merge conflicts *before* agents start by generating and freezing a shared interface layer |
+| **[CarTube](https://github.com/JainderBal/cartube)** | Android Auto app that puts a browser on the car screen | Registers as a navigation app to get a raw surface, then renders a WebView through a virtual display and replays car taps |
+
+---
+
+### 🤝 At a hackathon, I'm the one who…
+
+- Turns the idea into a **working demo** end to end: front end, API, data and the weird integration nobody else wants
+- Owns the **story**: the name, the pitch, the demo video and the Devpost write-up
+- Plans before typing: the problem, the user and the demo first, then the build
+- Ships cross-platform when needed: **web, desktop (Electron), iOS (Swift), Android (Kotlin)**
+- Uses **AI agents** as a force multiplier, and builds tools for them (see *multiagent*)
+
+---
+
+### 💻 Tech
+
+**Languages:** TypeScript · JavaScript · Python · C# · Swift · Kotlin · SQL · HTML/CSS
+**Frameworks & tools:** React · NestJS · Node.js · Electron · three.js · .NET / EF Core · UIKit · Prisma · PostgreSQL · Docker · Blender · Git
+
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS](https://img.shields.io/badge/css-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![SQL](https://img.shields.io/badge/sql-%2307405e.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white) 
+![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white&style=for-the-badge)
+![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white)
+![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white)
+![Three.js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)
 
+---
 
-Developer Tools: 
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) 
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-
-Libraries/Frameworks:
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) 
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) 
-![ReactJS](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
+### 🌱 Learning right now
+Game programming in JavaScript 👾 · building with AI agents 🤖 · Android with Kotlin 📱
