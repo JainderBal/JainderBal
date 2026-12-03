@@ -43,6 +43,7 @@ Built in one day with Christopher Cardoza and Fanuel Wara, out of 63 projects ·
 |---|---|---|
 | **[reality-cam](https://github.com/JainderBal/reality-cam)** | An AI camera crew for unscripted shows: the camera follows whoever is talking, labels each conversation live, cuts the clips and links them into storylines | Drives a DJI Osmo Pocket 3 over USB with custom control code (it has no SDK); on-device face and speech models; Claude only for judgement calls. Swift, FastAPI, Postgres, MCP |
 | **[Posture Coach](https://github.com/JainderBal/Posture)** | Desktop app that watches your posture through the webcam and nudges you only when you slouch | On-device pose + face tracking (MediaPipe, WASM), personal calibration, zero network calls. Downloadable installer |
+| **[Secure AI Assistant](https://github.com/JainderBal/secure-ai-assistant)** | Local AI assistant for a security class, with a vulnerable mode and attack scripts to show each defense working and failing | Network segmentation in Docker: only the TLS proxy is published, while the API and the local models (Ollama, Chroma) sit on internal networks with no internet access. Plus role-based RAG, input/output guardrails and a tamper-evident audit log |
 | **[multiagent](https://github.com/JainderBal/multiagent)** | Runs several Claude Code agents in parallel on one repo | Prevents merge conflicts *before* agents start by generating and freezing a shared interface layer |
 
 ---
