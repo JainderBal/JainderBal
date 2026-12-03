@@ -41,10 +41,9 @@ Built in one day with Christopher Cardoza and Fanuel Wara, out of 63 projects ·
 
 | Project | What it does | Interesting part |
 |---|---|---|
+| **[reality-cam](https://github.com/JainderBal/reality-cam)** | An AI camera crew for unscripted shows: the camera follows whoever is talking, labels each conversation live, cuts the clips and links them into storylines | Drives a DJI Osmo Pocket 3 over USB with custom control code (it has no SDK); on-device face and speech models; Claude only for judgement calls. Swift, FastAPI, Postgres, MCP |
 | **[Posture Coach](https://github.com/JainderBal/Posture)** | Desktop app that watches your posture through the webcam and nudges you only when you slouch | On-device pose + face tracking (MediaPipe, WASM), personal calibration, zero network calls. Downloadable installer |
-| **[ChargePath](https://github.com/JainderBal/Chargepath)** | iOS EV-charging app: live stations, road-trip planning with charging stops, in-app turn-by-turn navigation | Programmatic UIKit, MVVM + Coordinator, Open Charge Map + Google Navigation SDK, 46 unit tests, EN/FR |
 | **[multiagent](https://github.com/JainderBal/multiagent)** | Runs several Claude Code agents in parallel on one repo | Prevents merge conflicts *before* agents start by generating and freezing a shared interface layer |
-| **[CarTube](https://github.com/JainderBal/cartube)** | Android Auto app that puts a browser on the car screen | Registers as a navigation app to get a raw surface, then renders a WebView through a virtual display and replays car taps |
 
 ---
 
