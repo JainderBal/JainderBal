@@ -8,7 +8,7 @@ I'm an engineer with a marketer's brain. I care about who the product is for, ho
 
 ### 📣 Build in Public Winner: HackAI Toronto @ Stan (Dec 2026)
 
-<img src="assets/hackai-toronto-team.jpg" alt="Jainder and the team holding the $5k CAD Build in Public Winner cheque at HackAI Toronto" width="380" align="right">
+<img src="assets/hackai-toronto-team.jpg" alt="Jainder, Nathan Kim and Aaron Chin with a HackAI Toronto judge, holding the $5k CAD Build in Public Winner cheque" width="380" align="right">
 
 We documented the whole weekend, six-hour road trip included, and won **$5k CAD** against teams with 300k+ combined followers.
 
