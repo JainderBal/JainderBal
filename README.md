@@ -1,8 +1,21 @@
 ## Hi, I'm Jainder 👋
 
-**I build products people want, then I make people want them.** Third-year Computer Science student at John Abbott College (Montréal), and most recently **🥇 1st place at HackDécouverte II**.
+**I build products people want, then I make people want them.** Third-year Computer Science student at John Abbott College (Montréal), and a 2x hackathon winner: **📣 Build in Public winner at HackAI Toronto @ Stan** and **🥇 1st place at HackDécouverte II**.
 
 I'm an engineer with a marketer's brain. I care about who the product is for, how it feels the first time you open it, and the story that gets someone to try it. I ship working apps across web, desktop, iOS and Android, build with AI agents every day, and film and edit my own content.
+
+---
+
+### 📣 Build in Public Winner: HackAI Toronto @ Stan (Dec 2026)
+
+<img src="assets/hackai-toronto-team.jpg" alt="Jainder and the team holding the $5k CAD Build in Public Winner cheque at HackAI Toronto" width="380" align="right">
+
+We documented the whole weekend, six-hour road trip included, and won **$5k CAD** against teams with 300k+ combined followers.
+
+- 🤝 **Strangers into teammates:** I met Nathan Kim and Aaron Chin the week of the hackathon
+- 📈 **People followed along:** one build-in-public post about HackAI reached 36,000 people
+
+<br clear="right"/>
 
 ---
 
